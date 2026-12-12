@@ -6,3 +6,4 @@ config.toml
 .env
 test_*
 *.bak
+.DS_Store
